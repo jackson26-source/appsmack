@@ -1,0 +1,110 @@
+# appsmack
+
+> appsmack is an independent app studio that makes small, focused iPhone apps. Contact: support@appsmack.com
+
+## TubWise
+
+Free hot tub and pool water care app for iPhone. Tap your test strip colours and TubWise gives exact chemical doses, fixes cloudy or foamy water, and guides your drain and refill.
+
+- Website: https://appsmack.com/tubwise/
+- App Store: https://apps.apple.com/app/id6842198514
+- Support: https://appsmack.com/tubwise/support.html
+- Privacy: https://appsmack.com/tubwise/privacy.html
+- Price: Free. iPhone. No account, no ads, no tracking.
+
+### Test your water
+- Tap the colour that matches each pad on your test strip, or type the number
+- Free chlorine, bromine, pH, total alkalinity, stabilizer (CYA), calcium hardness, combined chlorine and salt
+- Every reading marked Low, Good or High against the right target for your water
+
+### Exact doses, in order
+- A step by step plan for your volume and the products you actually own
+- Amounts in teaspoons, tablespoons and cups, plus ounces and grams
+- The right order and the wait between chemicals, with pH adjusted in two parts so you never overshoot
+- Tick each step off as you add it
+
+### Fix what is wrong
+- Guides for cloudy or milky water, foam, strong chlorine smell or stinging eyes
+- Musty or swampy smells, itchy skin, green tint, white flakes or scale
+- pH that keeps rising and sanitizer that disappears fast
+- Each guide uses your last test to find the likely cause
+
+### Drain and refill
+- Tells you when the water is due for a change, based on your tub size and how often you soak
+- A 10 step checklist from flushing the lines to balancing the fresh water
+- Startup chemistry for the new fill and a reminder to retest in 24 hours
+
+### Know your gallons
+- Pick your inflatable or hard-shell hot tub model to get its volume
+- Or measure it, draw its shape, or trace a photo of your pool
+- Doses are only as good as the volume, so TubWise helps you get it right
+
+### Track it over time
+- Trend charts for chlorine, pH and alkalinity
+- Full history of every test and plan
+- Next test reminder on the home screen
+
+### Hot tubs and pools
+- Hot tub or pool mode with the right targets for each
+- Chlorine, bromine and salt water systems
+- Track several tubs and pools side by side
+
+### Private by design
+- No account, no ads, no tracking
+- Everything stays on your iPhone
+
+## Open Play Pal
+
+Pickleball open play app for iPhone. Fair partner rotations, paddle stack, king of the court, round robin and brackets, plus a score keeper that calls the score and shows it on your Lock Screen.
+
+- Website: https://appsmack.com/openplaypal/
+- App Store: https://apps.apple.com/app/id6842295508
+- Support: https://appsmack.com/openplaypal/support.html
+- Privacy: https://appsmack.com/openplaypal/privacy.html
+- Price: Free. iPhone. No account, no ads, no tracking.
+
+### Open play mixer
+- Tick who showed up, pick your courts and tap Start
+- New partners every round, with the fewest repeat partners and opponents
+- Fair sit-outs: fewest sit-outs first, nobody sits twice in a row
+- Balance teams by level, or group similar levels on a court
+- Mixed doubles with one man and one woman per team
+- Late arrivals and early leavers handled mid-session
+
+### Paddle stack
+- Players tap in as they arrive and the next four paddles take the court
+- 4 on 4 off, or winners stay for up to two games
+- Move a paddle to the front or take it off the rack
+
+### More formats
+- King of the court: winners move up a court, losers move down
+- Fixed teams round robin with standings
+- Tournament: pool play, then a seeded playoff bracket with byes
+- Change a score and the bracket fixes itself
+
+### Score keeper
+- Tap the side that won the rally
+- Side-out or rally scoring, games to 11, 15 or 21
+- Calls the score out loud and shows who serves from which side
+- Handles the 0-0-2 start and the second server
+- Undo any rally
+
+### Lock Screen live score
+- The score shows on your Lock Screen and in the Dynamic Island while you play
+- Updates with every rally without opening the app
+
+### Round timer
+- Timed rounds with a horn and a one-minute warning
+
+### Groups and season stats
+- Save your regular crew and tick everyone in with one tap
+- Win rates, best partners, toughest opponents and streaks
+- Standings for every session
+
+### Share the results
+- A results card with the podium, best duo and hot streak
+- Share the courts or the results to your group chat
+
+### Private by design
+- No account, no ads, no tracking
+- Your players and scores stay on your iPhone

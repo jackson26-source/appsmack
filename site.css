@@ -166,3 +166,13 @@ h1, h2, h3 { font-family: var(--display); letter-spacing: -.025em; line-height: 
 @media (max-width: 420px) {
   body.tubwise .nav a:first-child, body.opp .nav a:first-child { display: none; }
 }
+
+/* feature lists on app pages */
+.features { padding: clamp(40px, 6vw, 72px) 0 8px; }
+.features .intro { font-size: clamp(18px, 2.2vw, 22px); line-height: 1.45; max-width: 46ch; margin: 6px 0 clamp(28px, 4vw, 44px); color: var(--ink); text-wrap: pretty; }
+.fgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 0 clamp(24px, 4vw, 48px); }
+.fgroup { border-top: 1px solid var(--hair); padding: 22px 0 26px; break-inside: avoid; }
+.fgroup h3 { font-size: 21px; font-weight: 800; letter-spacing: -.02em; margin-bottom: 12px; }
+.fgroup ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+.fgroup li { position: relative; padding-left: 20px; color: var(--ink-2); font-size: 16px; line-height: 1.45; }
+.fgroup li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }

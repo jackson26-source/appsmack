@@ -1,0 +1,27 @@
+# appsmack
+
+> appsmack is an independent app studio that makes small, focused iPhone apps. Contact: support@appsmack.com
+
+## TubWise
+
+Free hot tub and pool water care app for iPhone. Tap your test strip colours and TubWise gives exact chemical doses, fixes cloudy or foamy water, and guides your drain and refill.
+
+- Website: https://appsmack.com/tubwise/
+- App Store: https://apps.apple.com/app/id6842198514
+- Support: https://appsmack.com/tubwise/support.html
+- Privacy: https://appsmack.com/tubwise/privacy.html
+- Price: Free. iPhone. No account, no ads, no tracking.
+
+## Open Play Pal
+
+Pickleball open play app for iPhone. Fair partner rotations, paddle stack, king of the court, round robin and brackets, plus a score keeper that calls the score and shows it on your Lock Screen.
+
+- Website: https://appsmack.com/openplaypal/
+- App Store: https://apps.apple.com/app/id6842295508
+- Support: https://appsmack.com/openplaypal/support.html
+- Privacy: https://appsmack.com/openplaypal/privacy.html
+- Price: Free. iPhone. No account, no ads, no tracking.
+
+## More
+
+- Full feature lists: https://appsmack.com/llms-full.txt
